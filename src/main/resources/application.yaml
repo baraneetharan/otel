@@ -36,15 +36,15 @@ spring:
     otlp:
       metrics:
         export:
-          url: http://otel-vizw.onrender.com:4318/v1/metrics
+          url: http://otel-vizw:4318/v1/metrics
     opentelemetry:
       tracing:
         export:
           otlp:
-            endpoint: http://otel-vizw.onrender.com:4318/v1/traces
+            endpoint: http://otel-vizw:4318/v1/traces
       logging:
         pattern:
           console: '%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] [${spring.application.name:}, %X{traceId}, %X{spanId}] %-5p %c{1} - %m%n'
         export:
           otlp:
-            endpoint: http://otel-vizw.onrender.com:4318/v1/logs
+            endpoint: http://otel-vizw:4318/v1/logs
